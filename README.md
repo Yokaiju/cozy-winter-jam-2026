@@ -6,6 +6,8 @@ Goals:
 - [x] Initial commit, file structure setup, project setup, player scene initialized
 - [ ] Figure out the main idea for the game
 
+<hr>
+
 Developers:
 - Adri Noth
 - Asephera
