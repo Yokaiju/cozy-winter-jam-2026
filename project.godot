@@ -13,7 +13,7 @@ config_version=5
 config/name="Cozy Winter Jam 2026"
 run/main_scene="uid://clqgwk6hffkne"
 config/features=PackedStringArray("4.8", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="uid://nllh4chs8cj2"
 
 [autoload]
 
