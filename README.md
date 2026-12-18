@@ -12,6 +12,7 @@ Goals:
 - [x] Audio manager
 - [ ] Game manager
 - [ ] Puzzle manager
+- [ ] Multiple complete-able puzzles
 - [ ] Dialogue manager
 - [x] Interactive class
 - [x] NPC class
