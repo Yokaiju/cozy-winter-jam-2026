@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://8auellitaa6o"]
 
 [ext_resource type="Script" uid="uid://cpnuyhc0mf72o" path="res://src/world/props/interactable/interactable.gd" id="1_5b0pf"]
-[ext_resource type="Texture2D" uid="uid://cqbcwit1erc4v" path="res://assets/textures/test-texture.png" id="2_urk6h"]
+[ext_resource type="Texture2D" uid="uid://cqbcwit1erc4v" path="res://assets/textures/debug/test-texture.png" id="2_urk6h"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5b0pf"]
 size = Vector2(16, 6)
