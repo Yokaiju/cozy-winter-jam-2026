@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 Global="*uid://c8e0y4lvy78hm"
 SignalBus="*uid://c0j2gfrv5vo73"
+AudioManager="*uid://cloxn2c76mxss"
 
 [display]
 

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cloxn2c76mxss"]
+
+[ext_resource type="Script" uid="uid://h8rvivx40a6i" path="res://src/globals/managers/audio_manager.gd" id="1_1pupr"]
+
+[node name="AudioManager" type="Node2D" unique_id=1251831577 node_paths=PackedStringArray("sounds")]
+script = ExtResource("1_1pupr")
+sounds = [NodePath("AudioStreamPlayer2D")]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=261598681]
