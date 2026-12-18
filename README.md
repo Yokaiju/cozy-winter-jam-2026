@@ -4,8 +4,20 @@
 
 Goals:
 - [x] Initial commit, file structure setup, project setup, player scene initialized
-- [ ] Figure out the main idea for the game
-- [ ] Flesh out the Figma; minimum requirements, core developments to complete, tasks per person
+- [x] Figure out the main idea for the game
+- [x] Flesh out the Figma; minimum requirements, core developments to complete, tasks per person
+- [ ] Basic player movement + flipping
+- [ ] Mask layers
+- [ ] Audio manager
+- [ ] Game manager
+- [ ] Puzzle manager
+- [ ] Dialogue manager
+- [ ] Interactive class
+- [ ] NPC class
+- [ ] Basic world scene
+- [ ] World scene fleshed out
+- [ ] OST created, SFX integrated into the game
+- [ ] Able to beat the game
 
 <hr>
 
