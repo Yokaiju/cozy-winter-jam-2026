@@ -18,7 +18,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/margin_left = 32
-theme_override_constants/margin_top = 192
+theme_override_constants/margin_top = 122
 theme_override_constants/margin_right = 32
 theme_override_constants/margin_bottom = 32
 
@@ -26,7 +26,7 @@ theme_override_constants/margin_bottom = 32
 layout_mode = 2
 size_flags_vertical = 0
 theme = ExtResource("1_bgw8p")
-theme_override_font_sizes/font_size = 54
+theme_override_font_sizes/font_size = 92
 text = "Southern Lights"
 horizontal_alignment = 1
 
@@ -36,24 +36,20 @@ layout_mode = 2
 size_flags_horizontal = 4
 theme_override_constants/separation = 31
 
-[node name="Empty" type="Label" parent="MarginContainer/VBoxContainer" unique_id=181468241]
+[node name="Empty" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1628134631]
 layout_mode = 2
 theme = ExtResource("1_bgw8p")
-theme_override_font_sizes/font_size = 54
-horizontal_alignment = 1
-
-[node name="Empty2" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1628134631]
-layout_mode = 2
-theme = ExtResource("1_bgw8p")
-theme_override_font_sizes/font_size = 33
+theme_override_font_sizes/font_size = 181
 horizontal_alignment = 1
 
 [node name="Play" type="Button" parent="MarginContainer/VBoxContainer" unique_id=995749696]
+custom_minimum_size = Vector2(0, 35)
 layout_mode = 2
 theme = ExtResource("1_bgw8p")
 text = "Play"
 
 [node name="Debug" type="Button" parent="MarginContainer/VBoxContainer" unique_id=96353658]
+custom_minimum_size = Vector2(0, 35)
 layout_mode = 2
 theme = ExtResource("1_bgw8p")
 text = "Debug"

@@ -1,4 +1,8 @@
 [gd_resource type="Theme" format=3 uid="uid://dij5g0sqpb6qv"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bgw8p"]
+bg_color = Color(0, 0, 0, 1)
+
 [resource]
+Button/styles/normal = SubResource("StyleBoxFlat_bgw8p")
 Label/colors/font_color = Color(0, 0, 0, 1)
