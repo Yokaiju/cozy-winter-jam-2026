@@ -5,6 +5,8 @@ Developers:
 - Asephera
 - K4IJU
 
+<hr>
+
 "2D game where you go to various locations of a penguin town / area to restore it with lights for the big holiday celebration, different tracks for different areas and restoration of light"
 
 Goals:
