@@ -5,6 +5,7 @@
 Goals:
 - [x] Initial commit, file structure setup, project setup, player scene initialized
 - [ ] Figure out the main idea for the game
+- [ ] Flesh out the Figma; minimum requirements, core developments to complete, tasks per person
 
 <hr>
 
