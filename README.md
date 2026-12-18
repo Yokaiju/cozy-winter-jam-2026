@@ -1,1 +1,31 @@
-# cozy-winter-jam-2026
+# Cozy Winter Jam 2026
+
+"2D game where you go to various locations of a penguin town / area to restore it with lights for the big holiday celebration, different tracks for different areas and restoration of light"
+
+Goals:
+- [x] Initial commit, file structure setup, project setup, player scene initialized
+- [x] Figure out the main idea for the game
+- [x] Flesh out the Figma; minimum requirements, core developments to complete, tasks per person
+- [ ] Basic player movement + flipping
+- [ ] Animation (idle + blinking, walking) for player and NPCs, props in the world
+- [ ] Mask layers
+- [ ] Audio manager
+- [ ] Game manager
+- [ ] Puzzle manager
+- [ ] Dialogue manager
+- [ ] Interactive class
+- [ ] NPC class
+- [ ] Basic world scene
+- [ ] World scene fleshed out
+- [ ] OST created, SFX integrated into the game
+- [ ] Able to beat the game
+
+<hr>
+
+Developers:
+- Adri Noth
+- Asephera
+- K4IJU
+
+
+
