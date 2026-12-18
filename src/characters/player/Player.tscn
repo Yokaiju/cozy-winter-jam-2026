@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b2fagbbllquj8"]
+
+[ext_resource type="Script" uid="uid://1ieehomxreh5" path="res://src/characters/player/player.gd" id="1_mcicm"]
+[ext_resource type="Texture2D" uid="uid://nllh4chs8cj2" path="res://assets/textures/annie-static.png" id="2_f01tj"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wm4p6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_f01tj")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Player" type="CharacterBody2D" unique_id=736030379]
+script = ExtResource("1_mcicm")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1965344369]
+sprite_frames = SubResource("SpriteFrames_wm4p6")

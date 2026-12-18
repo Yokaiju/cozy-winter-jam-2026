@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://xe7vb0gvc4m6"]
 
-[ext_resource type="PackedScene" uid="uid://b2fagbbllquj8" path="res://src/characters/Player.tscn" id="1_4y181"]
+[ext_resource type="PackedScene" uid="uid://b2fagbbllquj8" path="res://src/characters/player/Player.tscn" id="1_4y181"]
 
 [node name="Town" type="Node2D" unique_id=273207546]
 
 [node name="Player" parent="." unique_id=2106492191 instance=ExtResource("1_4y181")]
+position = Vector2(550, 303)
+scale = Vector2(4, 4)
