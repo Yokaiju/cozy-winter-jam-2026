@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://bfa1ugnwmh5gf"]
+
+[ext_resource type="Theme" uid="uid://dij5g0sqpb6qv" path="res://assets/themes/Main.tres" id="1_0bc0r"]
+[ext_resource type="Texture2D" uid="uid://yn8tl745n0yx" path="res://assets/textures/ui/menus/debugowl.png" id="1_8rvph"]
+[ext_resource type="PackedScene" uid="uid://bemato4w5vla" path="res://src/ui/menus/SceneSwapButton.tscn" id="2_8rvph"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rd67x"]
+bg_color = Color(1, 1, 1, 1)
+
+[node name="MainMenu" type="Control" unique_id=974146728]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=1818891740]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer2" unique_id=1837678235]
+layout_mode = 2
+texture = ExtResource("1_8rvph")
+expand_mode = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=937853704]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 122
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="Title" type="Label" parent="MarginContainer" unique_id=1079817944]
+layout_mode = 2
+size_flags_vertical = 0
+theme = ExtResource("1_0bc0r")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 92
+text = "DEBUG"
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1590103599]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 31
+
+[node name="Empty" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1628134631]
+layout_mode = 2
+theme = ExtResource("1_0bc0r")
+theme_override_font_sizes/font_size = 113
+horizontal_alignment = 1
+
+[node name="InteractionTest" parent="MarginContainer/VBoxContainer" unique_id=2146603907 instance=ExtResource("2_8rvph")]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_rd67x")
+text = "InteractionTest"
+scene = "uid://xe7vb0gvc4m6"
+
+[node name="MainMenu" parent="MarginContainer/VBoxContainer" unique_id=591087668 instance=ExtResource("2_8rvph")]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_rd67x")
+text = "Main Menu"
+scene = "uid://clqgwk6hffkne"

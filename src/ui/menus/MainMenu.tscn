@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://clqgwk6hffkne"]
 
 [ext_resource type="Theme" uid="uid://dij5g0sqpb6qv" path="res://assets/themes/Main.tres" id="1_bgw8p"]
+[ext_resource type="PackedScene" uid="uid://bemato4w5vla" path="res://src/ui/menus/SceneSwapButton.tscn" id="2_egedm"]
 
 [node name="MainMenu" type="Control" unique_id=974146728]
 layout_mode = 3
@@ -26,6 +27,7 @@ theme_override_constants/margin_bottom = 32
 layout_mode = 2
 size_flags_vertical = 0
 theme = ExtResource("1_bgw8p")
+theme_override_constants/outline_size = 6
 theme_override_font_sizes/font_size = 92
 text = "Southern Lights"
 horizontal_alignment = 1
@@ -42,14 +44,11 @@ theme = ExtResource("1_bgw8p")
 theme_override_font_sizes/font_size = 181
 horizontal_alignment = 1
 
-[node name="Play" type="Button" parent="MarginContainer/VBoxContainer" unique_id=995749696]
-custom_minimum_size = Vector2(0, 35)
+[node name="Play" parent="MarginContainer/VBoxContainer" unique_id=2146603907 instance=ExtResource("2_egedm")]
 layout_mode = 2
-theme = ExtResource("1_bgw8p")
-text = "Play"
+scene = "uid://xe7vb0gvc4m6"
 
-[node name="Debug" type="Button" parent="MarginContainer/VBoxContainer" unique_id=96353658]
-custom_minimum_size = Vector2(0, 35)
+[node name="Debug" parent="MarginContainer/VBoxContainer" unique_id=591087668 instance=ExtResource("2_egedm")]
 layout_mode = 2
-theme = ExtResource("1_bgw8p")
 text = "Debug"
+scene = "uid://bfa1ugnwmh5gf"

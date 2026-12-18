@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bemato4w5vla"]
+
+[ext_resource type="Theme" uid="uid://dij5g0sqpb6qv" path="res://assets/themes/Main.tres" id="1_e2dop"]
+[ext_resource type="Script" uid="uid://duke31g1ypr45" path="res://src/ui/menus/scene_swap_button.gd" id="2_hqx2i"]
+
+[node name="Play" type="Button" unique_id=2146603907]
+custom_minimum_size = Vector2(0, 35)
+theme = ExtResource("1_e2dop")
+text = "Play"
+script = ExtResource("2_hqx2i")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]
