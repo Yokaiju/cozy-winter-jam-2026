@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://bbjd44sr3g5o8"]
+
+[ext_resource type="Script" uid="uid://dcp6sje0n20ph" path="res://src/characters/npc/npc.gd" id="1_e3x7p"]
+[ext_resource type="Texture2D" uid="uid://dudmqtuw1sfbf" path="res://assets/textures/debug/yulebarr.png" id="2_e3x7p"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wm4p6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_e3x7p")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f01tj"]
+size = Vector2(20, 22)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_e3x7p"]
+radius = 99.0202
+
+[node name="NPC" type="CharacterBody2D" unique_id=736030379]
+y_sort_enabled = true
+collision_mask = 3
+script = ExtResource("1_e3x7p")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1965344369]
+scale = Vector2(1.96, 1.96)
+sprite_frames = SubResource("SpriteFrames_wm4p6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=891441075]
+scale = Vector2(4, 4)
+shape = SubResource("RectangleShape2D_f01tj")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=79603768]
+collision_layer = 4
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1897695132]
+shape = SubResource("CircleShape2D_e3x7p")
+debug_color = Color(0.9624018, 2.695322e-06, 0.5075832, 0.41960785)
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

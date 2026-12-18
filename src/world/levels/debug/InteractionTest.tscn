@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://8auellitaa6o" path="res://src/world/props/interactable/Interactable.tscn" id="2_m0fdg"]
 [ext_resource type="Texture2D" uid="uid://cidvnlvau038g" path="res://assets/textures/debug/mr0smqx.png" id="3_m0fdg"]
 [ext_resource type="Texture2D" uid="uid://bsbv2rvnyitve" path="res://assets/textures/debug/222.png" id="3_yj4tj"]
+[ext_resource type="PackedScene" uid="uid://bbjd44sr3g5o8" path="res://src/characters/npc/NPC.tscn" id="5_xif5o"]
 
 [node name="InteractionTest" type="Node2D" unique_id=273207546]
 
@@ -11,7 +12,6 @@
 
 [node name="Player" parent="." unique_id=2106492191 instance=ExtResource("1_p7t37")]
 position = Vector2(550, 303)
-scale = Vector2(4, 4)
 
 [node name="Interactables" type="Node2D" parent="." unique_id=507887215]
 
@@ -79,6 +79,9 @@ it's just time
 [node name="Interactable2" parent="Interactables" unique_id=879115723 instance=ExtResource("2_m0fdg")]
 position = Vector2(893.99994, 415)
 scale = Vector2(10, 10)
+
+[node name="NPC" parent="." unique_id=736030379 instance=ExtResource("5_xif5o")]
+position = Vector2(697, 136)
 
 [editable path="Interactables/HereIsTime"]
 [editable path="Interactables/IAmSandOnABeach"]

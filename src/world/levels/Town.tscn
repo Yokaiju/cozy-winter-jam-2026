@@ -6,4 +6,3 @@
 
 [node name="Player" parent="." unique_id=2106492191 instance=ExtResource("1_uow34")]
 position = Vector2(550, 303)
-scale = Vector2(4, 4)
