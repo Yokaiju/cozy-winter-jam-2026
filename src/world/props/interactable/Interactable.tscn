@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://8auellitaa6o"]
 
 [ext_resource type="Script" uid="uid://cpnuyhc0mf72o" path="res://src/world/props/interactable/interactable.gd" id="1_5b0pf"]
+[ext_resource type="Texture2D" uid="uid://cqbcwit1erc4v" path="res://assets/textures/test-texture.png" id="2_urk6h"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5b0pf"]
 
@@ -8,6 +9,7 @@
 radius = 16.03122
 
 [node name="Interactable" type="StaticBody2D" unique_id=1599423042]
+y_sort_enabled = true
 collision_layer = 4
 collision_mask = 2
 script = ExtResource("1_5b0pf")
@@ -16,6 +18,8 @@ script = ExtResource("1_5b0pf")
 shape = SubResource("RectangleShape2D_5b0pf")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=715399456]
+scale = Vector2(0.045, 0.045)
+texture = ExtResource("2_urk6h")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=331858381]
 collision_layer = 4

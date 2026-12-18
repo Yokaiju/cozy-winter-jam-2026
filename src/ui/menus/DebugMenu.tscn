@@ -67,7 +67,7 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_styles/normal = SubResource("StyleBoxFlat_rd67x")
 text = "InteractionTest"
-scene = "uid://xe7vb0gvc4m6"
+scene = "uid://cam6de1qiwqm3"
 
 [node name="MainMenu" parent="MarginContainer/VBoxContainer" unique_id=591087668 instance=ExtResource("2_8rvph")]
 layout_mode = 2

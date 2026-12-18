@@ -18,6 +18,7 @@ animations = [{
 size = Vector2(20, 22)
 
 [node name="Player" type="CharacterBody2D" unique_id=736030379]
+y_sort_enabled = true
 collision_layer = 2
 collision_mask = 5
 script = ExtResource("1_mcicm")
@@ -27,3 +28,5 @@ sprite_frames = SubResource("SpriteFrames_wm4p6")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=891441075]
 shape = SubResource("RectangleShape2D_f01tj")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1565019261]
