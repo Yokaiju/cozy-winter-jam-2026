@@ -4,7 +4,7 @@ class_name Interactable
 
 # Overrideable
 func interact() -> void:
-	pass
+	print("Player interacted with " + name)
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	print(name + ": " + body.name + " entered range!")
