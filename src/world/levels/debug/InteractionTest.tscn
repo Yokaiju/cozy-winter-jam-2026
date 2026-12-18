@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://b2fagbbllquj8" path="res://src/characters/player/Player.tscn" id="1_p7t37"]
 [ext_resource type="PackedScene" uid="uid://8auellitaa6o" path="res://src/world/props/interactable/Interactable.tscn" id="2_m0fdg"]
 [ext_resource type="Texture2D" uid="uid://cidvnlvau038g" path="res://assets/textures/debug/mr0smqx.png" id="3_m0fdg"]
+[ext_resource type="Texture2D" uid="uid://bsbv2rvnyitve" path="res://assets/textures/debug/222.png" id="3_yj4tj"]
 
 [node name="InteractionTest" type="Node2D" unique_id=273207546]
 
@@ -30,6 +31,14 @@ scale = Vector2(10, 10)
 position = Vector2(648.9998, -441)
 scale = Vector2(10, 10)
 
+[node name="HereIsTime" parent="Interactables" unique_id=1529959224 instance=ExtResource("2_m0fdg")]
+position = Vector2(-44, -4444)
+scale = Vector2(44, 44)
+
+[node name="Sprite2D" parent="Interactables/HereIsTime" index="1" unique_id=715399456]
+scale = Vector2(0.025, 0.025)
+texture = ExtResource("3_yj4tj")
+
 [node name="Interactable6" parent="Interactables" unique_id=88383919 instance=ExtResource("2_m0fdg")]
 position = Vector2(2335, -73.00006)
 scale = Vector2(10, 10)
@@ -55,8 +64,21 @@ scale = Vector2(0.025, 0.025)
 texture = ExtResource("3_m0fdg")
 flip_h = true
 
+[node name="Label" type="Label" parent="Interactables/IAmSandOnABeach" unique_id=810495157]
+offset_left = -8.999901
+offset_top = 11.799999
+offset_right = 30.0001
+offset_bottom = 34.8
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 5
+text = "it's not a question
+it's just time
+/ s k e l e t o n
+12 - 18 - 2026"
+
 [node name="Interactable2" parent="Interactables" unique_id=879115723 instance=ExtResource("2_m0fdg")]
 position = Vector2(893.99994, 415)
 scale = Vector2(10, 10)
 
+[editable path="Interactables/HereIsTime"]
 [editable path="Interactables/IAmSandOnABeach"]
