@@ -25,3 +25,6 @@ func _input(event: InputEvent) -> void:
 			animated_sprite_2d.flip_h = true
 		elif (direction.x < 0):
 			animated_sprite_2d.flip_h = false
+	
+	if (event.is_action_pressed("interact")):
+		SignalBus.interact.emit()
