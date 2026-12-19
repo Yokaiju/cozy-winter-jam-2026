@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cqbcwit1erc4v"
-path="res://.godot/imported/test-texture.png-1366513b23e2a69411d3c8b440e29616.ctex"
+uid="uid://nllh4chs8cj2"
+path="res://.godot/imported/annie-static.png-eb1f2fed7c90afa25f522b4408bd9b0e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/test-texture.png"
-dest_files=["res://.godot/imported/test-texture.png-1366513b23e2a69411d3c8b440e29616.ctex"]
+source_file="res://assets/textures/player/annie-static.png"
+dest_files=["res://.godot/imported/annie-static.png-eb1f2fed7c90afa25f522b4408bd9b0e.ctex"]
 
 [params]
 

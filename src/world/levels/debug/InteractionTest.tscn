@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://bbjd44sr3g5o8" path="res://src/characters/npc/NPC.tscn" id="5_xif5o"]
 
 [node name="InteractionTest" type="Node2D" unique_id=273207546]
+y_sort_enabled = true
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2096564897]
 
@@ -14,6 +15,7 @@
 position = Vector2(550, 303)
 
 [node name="Interactables" type="Node2D" parent="." unique_id=507887215]
+y_sort_enabled = true
 
 [node name="Interactable" parent="Interactables" unique_id=1599423042 instance=ExtResource("2_m0fdg")]
 position = Vector2(242, 212)
