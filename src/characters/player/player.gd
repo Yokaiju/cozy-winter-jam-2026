@@ -26,26 +26,6 @@ func _physics_process(delta: float) -> void:
 func _input(event: InputEvent) -> void:
 	direction = Input.get_vector("left", "right", "up", "down").normalized()
 	
-	if true: pass
-	elif (event.is_action_pressed("left") || event.is_action_pressed("right")):
-		if (direction.x > 0):
-			animation_player.play("walk_right")
-			#animated_sprite_2d.flip_h = true
-		elif (direction.x < 0):
-			animation_player.play("walk_left")
-			#animated_sprite_2d.flip_h = false
-	elif (event.is_action_released("left") || event.is_action_released("right")):
-		if animation_player.current_animation == "walk_left":
-			animation_player.play("RESET")
-		elif animation_player.current_animation == "walk_right":
-			animation_player.play("reset_right")
-		#animation_player.pause()
-	elif (event.is_action_pressed("up") || event.is_action_pressed("down")):
-		if animation_player.current_animation == "RESET":
-			animation_player.play("walk_left")
-		elif animation_player.current_animation == "reset_right":
-			animation_player.play("walk_right")
-	
 	if (event.is_action_pressed("interact")):
 		SignalBus.interact.emit()
 
