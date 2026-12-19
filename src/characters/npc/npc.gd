@@ -7,10 +7,15 @@ class_name NPC
 var player : CharacterBody2D
 
 @export var is_facing_right_by_default : bool = true
+@export var dialogue: DialogueData
 
 # Overrideable
 func interact() -> void:
 	print("Player interacted with " + name)
+	
+	print("Dialogue test... ")
+	print("no test yet")
+	
 
 func _process(delta: float) -> void:
 	if (player):

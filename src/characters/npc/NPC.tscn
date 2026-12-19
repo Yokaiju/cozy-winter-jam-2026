@@ -2,6 +2,38 @@
 
 [ext_resource type="Script" uid="uid://dcp6sje0n20ph" path="res://src/characters/npc/npc.gd" id="1_e3x7p"]
 [ext_resource type="Texture2D" uid="uid://dudmqtuw1sfbf" path="res://assets/textures/debug/yulebarr.png" id="2_e3x7p"]
+[ext_resource type="Script" uid="uid://ccsutibylmjd2" path="res://src/resources/dialogue_line.gd" id="2_hhpqh"]
+[ext_resource type="Script" uid="uid://cr6cwxqgmcoq8" path="res://src/resources/dialogue_choice.gd" id="3_uaxiq"]
+[ext_resource type="Script" uid="uid://gw3lj8tjoyej" path="res://src/resources/dialogue_data.gd" id="4_46as0"]
+
+[sub_resource type="Resource" id="Resource_w17en"]
+script = ExtResource("2_hhpqh")
+id = "0"
+speaker = "john"
+text = "heh..."
+next_id = "1"
+metadata/_custom_type_script = "uid://ccsutibylmjd2"
+
+[sub_resource type="Resource" id="Resource_y1866"]
+script = ExtResource("2_hhpqh")
+id = "1"
+speaker = "john. still"
+text = "barrrrrr"
+next_id = "2"
+metadata/_custom_type_script = "uid://ccsutibylmjd2"
+
+[sub_resource type="Resource" id="Resource_hhpqh"]
+script = ExtResource("2_hhpqh")
+id = "2"
+speaker = "literally satan"
+text = "AHHHHHHHHHHH"
+metadata/_custom_type_script = "uid://ccsutibylmjd2"
+
+[sub_resource type="Resource" id="Resource_e3x7p"]
+script = ExtResource("4_46as0")
+lines = Array[ExtResource("2_hhpqh")]([SubResource("Resource_w17en"), SubResource("Resource_y1866"), SubResource("Resource_hhpqh")])
+start_id = "0"
+metadata/_custom_type_script = "uid://gw3lj8tjoyej"
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_wm4p6"]
 animations = [{
@@ -24,6 +56,7 @@ radius = 99.0202
 y_sort_enabled = true
 collision_mask = 3
 script = ExtResource("1_e3x7p")
+dialogue = SubResource("Resource_e3x7p")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1965344369]
 scale = Vector2(1.96, 1.96)
