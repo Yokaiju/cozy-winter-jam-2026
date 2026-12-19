@@ -7,7 +7,10 @@ Goals:
 - [x] Figure out the main idea for the game
 - [x] Flesh out the Figma; minimum requirements, core developments to complete, tasks per person
 - [x] Basic player movement + flipping
-- [ ] Animation (idle + blinking, walking) for player and NPCs, props in the world
+- [x] Animation (walking) for player 
+- [ ] Animation (idle + blinking) for player
+- [ ] Animation for NPCs
+- [ ] Animation for props in the world
 - [x] Mask layers
 - [x] Audio manager
 - [ ] Game manager
