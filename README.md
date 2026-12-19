@@ -13,7 +13,6 @@ Goals:
 - [ ] Animation for props in the world
 - [x] Mask layers
 - [x] Audio manager
-- [ ] Game manager
 - [ ] Puzzle manager
 - [ ] Multiple complete-able puzzles
 - [ ] Dialogue manager
