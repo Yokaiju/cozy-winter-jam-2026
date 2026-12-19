@@ -18,7 +18,7 @@ func _process(delta: float) -> void:
 	move_and_slide()
 
 func _input(event: InputEvent) -> void:
-	direction = Input.get_vector("left", "right", "up", "down").normalized()
+	direction = Input.get_vector("left", "right", "up", "down").normalized() # wasd, arrow keys
 	
 	if (event.is_action("left") || event.is_action("right")):
 		if (direction.x > 0):
@@ -26,5 +26,5 @@ func _input(event: InputEvent) -> void:
 		elif (direction.x < 0):
 			animated_sprite_2d.flip_h = false
 	
-	if (event.is_action_pressed("interact")):
+	if (event.is_action_pressed("interact")): # E, space, lc, rc
 		SignalBus.interact.emit()
